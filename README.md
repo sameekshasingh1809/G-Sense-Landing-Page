@@ -2,7 +2,7 @@
 
 Landing page for **G-Sense (HEIN)**, a hyperlocal environmental intelligence project built for the Graphaethon hackathon.
 
-**Live demo:** https://yourusername.github.io/g-sense-landing-page/
+**Live demo:** https://sameekshasingh1809.github.io/G-Sense-Landing-Page/
 
 ## My role
 I designed and built this landing page as part of a team project. [Add one line on who built the hardware, the app, and the AI parts, e.g. "Hardware and app were built by my teammates."]
